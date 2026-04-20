@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: ${CATE_DB_URL:jdbc:postgresql://cate-db:5432/cate}
+    username: ${CATE_DB_USER:cate}
+    password: ${CATE_DB_PASSWORD:}
+    driverClassName: org.postgresql.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
